@@ -1,0 +1,161 @@
+╔═══════════════════════════════════════════════════════════════════════════╗
+║                    INTERFACE PREVIEW - WHAT YOU'LL SEE                    ║
+╚═══════════════════════════════════════════════════════════════════════════╝
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│                     OPTION 1: GRAPHICAL INTERFACE                       │
+│                   (When you click START_HERE_GUI.command)                │
+└─────────────────────────────────────────────────────────────────────────┘
+
+When the window opens, you'll see:
+
+╔═════════════════════════════════════════════════════════════════════════╗
+║        theHarvester - OSINT Intelligence Gathering                      ║
+╠═════════════════════════════════════════════════════════════════════════╣
+║                                                                         ║
+║  ┌─ Search Settings ──────────────────────────────────────────────┐   ║
+║  │                                                                  │   ║
+║  │  Target Domain: [example.com                            ]       │   ║
+║  │                                                                  │   ║
+║  │  Search Type:   [Quick Search (Fast, basic results) ▼  ]       │   ║
+║  │                                                                  │   ║
+║  │  Result Limit:  ○ 50 (Fast)  ● 100 (Recommended)  ○ 500        │   ║
+║  │                                                                  │   ║
+║  │  Save Results:  ☑ Save to file  [results_20241016_103045]      │   ║
+║  │                                                                  │   ║
+║  └──────────────────────────────────────────────────────────────────┘   ║
+║                                                                         ║
+║  [Start Search] [Stop] [Clear Output]                        [Help]    ║
+║                                                                         ║
+║  [▓▓▓▓▓▓▓▓▓▓▓░░░░░░░░░░░░] Searching...                               ║
+║                                                                         ║
+║  ┌─ Results ───────────────────────────────────────────────────────┐   ║
+║  │                                                                  │   ║
+║  │  Starting search on: tesla.com                                  │   ║
+║  │  Using sources: crtsh,hackertarget,rapiddns                     │   ║
+║  │  ═══════════════════════════════════════════════════════         │   ║
+║  │                                                                  │   ║
+║  │  [*] Target: tesla.com                                          │   ║
+║  │  [*] Searching CRTsh...                                         │   ║
+║  │  [*] Searching Hackertarget...                                  │   ║
+║  │                                                                  │   ║
+║  │  [*] Hosts found: 332                                           │   ║
+║  │  ------------------------                                        │   ║
+║  │  ai-api.tesla.com                                               │   ║
+║  │  auth-stage.tesla.com                                           │   ║
+║  │  ↓                                                               │   ║
+║  └──────────────────────────────────────────────────────────────────┘   ║
+║                                                                         ║
+║  Status: Search completed successfully                                 ║
+╚═════════════════════════════════════════════════════════════════════════╝
+
+✨ Features:
+  • Drop-down menus (no typing complex commands!)
+  • Radio buttons for easy selection
+  • Progress bar shows activity
+  • Results appear in real-time
+  • Help button for instant guidance
+
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│                      OPTION 2: MENU INTERFACE                           │
+│                  (When you click START_HERE_MENU.command)               │
+└─────────────────────────────────────────────────────────────────────────┘
+
+When the terminal opens, you'll see:
+
+================================================
+    theHarvester - Easy OSINT Tool
+    Simple Menu Interface
+================================================
+
+
+What would you like to search for?
+
+1) Quick Search - Fast results from free sources
+2) Deep Search - Comprehensive search (takes longer)
+3) Find Subdomains Only
+4) Find Emails Only
+5) Custom Search - Choose your own sources
+6) Help - Learn about the tool
+7) Exit
+
+Choose an option (1-7): _
+
+Then you type a number and follow the prompts:
+
+Enter the domain to search (example: tesla.com): tesla.com
+
+How many results do you want? (default: 100)
+1) 50 results (fast)
+2) 100 results (recommended)
+3) 500 results (thorough)
+4) Custom number
+Choose (1-4): 2
+
+Save results to a file? (y/n): y
+Enter filename (without extension): my_search
+
+Starting quick search on tesla.com...
+This will use: Certificate logs, DNS records, and URL scans
+
+[Results appear here...]
+
+✨ Features:
+  • Simple numbered choices
+  • Clear prompts
+  • Step-by-step guidance
+  • Works anywhere (even via SSH)
+
+
+╔═══════════════════════════════════════════════════════════════════════╗
+║                         COMPARISON                                    ║
+╠═══════════════════════════════════════════════════════════════════════╣
+║                                                                       ║
+║  GUI Interface (START_HERE_GUI.command)                               ║
+║  ✓ Most user-friendly                                                 ║
+║  ✓ Visual progress indicators                                         ║
+║  ✓ Click buttons instead of typing                                    ║
+║  ✓ Real-time results display                                          ║
+║  ✓ Built-in help                                                      ║
+║  - Requires graphical environment (macOS GUI)                         ║
+║                                                                       ║
+║  Menu Interface (START_HERE_MENU.command)                             ║
+║  ✓ Works in any terminal                                              ║
+║  ✓ Fast and lightweight                                               ║
+║  ✓ Good for remote access                                             ║
+║  ✓ Simple numbered menus                                              ║
+║  - Text-based (no fancy graphics)                                     ║
+║                                                                       ║
+╚═══════════════════════════════════════════════════════════════════════╝
+
+
+╔═══════════════════════════════════════════════════════════════════════╗
+║                    RECOMMENDED FOR BEGINNERS                          ║
+╠═══════════════════════════════════════════════════════════════════════╣
+║                                                                       ║
+║  1. Double-click: START_HERE_GUI.command                              ║
+║                                                                       ║
+║  2. You'll see a nice window with buttons                             ║
+║                                                                       ║
+║  3. Fill in:                                                          ║
+║     • Domain: tesla.com (or any domain to test)                       ║
+║     • Search Type: Quick Search                                       ║
+║     • Result Limit: 100 (Recommended)                                 ║
+║     • Save Results: ✓ Checked                                         ║
+║                                                                       ║
+║  4. Click the big green "Start Search" button                         ║
+║                                                                       ║
+║  5. Watch the results appear!                                         ║
+║                                                                       ║
+║  That's it! No coding required! 🎉                                    ║
+║                                                                       ║
+╚═══════════════════════════════════════════════════════════════════════╝
+
+
+Need help? Read: HOW_TO_USE.md
+Quick start? Read: README_START_HERE.md
+Folder layout? Read: FOLDER_GUIDE.txt
+
+Happy OSINT gathering! 🔍✨
+
